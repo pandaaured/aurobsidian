@@ -1,4 +1,7 @@
-This is a sample theme for Obsidian ([https://obsidian.md](https://obsidian.md/)).
+# aurobsidian
+
+This is a personal theme that is styled loosely on the site of `oxide.computer`. 
+TODO: Add an install script that moves any changes here to the obsidian vault.
 
 ## First Time publishing a theme?
 
